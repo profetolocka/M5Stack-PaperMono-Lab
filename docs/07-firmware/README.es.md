@@ -10,8 +10,14 @@
 
 ## Alcance
 
-Pruebas de distintos firmwares, tanto oficiales como no oficiales, excluyendo plataformas de desarrollo.
+Pruebas de distintos firmwares alernativos y no oficiales.
 
+Guías técnicas y notas de evaluación.
+
+| Sección | Descripción |
+| :--- | :--- |
+| [Mono Suite](01-MonoSuite/README.es.md) | Mono Suite. |
+| [CrossPoint](02-CrossPoint/README.es.md) | Cross Point. |
 | [MonoMesh](firmware/monomesh/README.es.md) | Cliente Meshtastic independiente. |
 
 ---
