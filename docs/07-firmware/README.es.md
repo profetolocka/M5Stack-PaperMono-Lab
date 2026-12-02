@@ -8,18 +8,11 @@
 
 ---
 
-> **Estado:** Previsto — todavía no se han publicado resultados ni código.
-
 ## Alcance
 
-Pruebas de compatibilidad, incluida la posibilidad de soporte de Meshtastic.
+Pruebas de distintos firmwares, tanto oficiales como no oficiales, excluyendo plataformas de desarrollo.
 
-## Temas a desarrollar
-
-- Contexto y objetivos
-- Montaje y procedimiento de prueba
-- Observaciones y resultados
-- Conclusiones y referencias
+| [MonoMesh](firmware/monomesh/README.es.md) | Cliente Meshtastic independiente. |
 
 ---
 
