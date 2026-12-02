@@ -16,9 +16,9 @@ Guías técnicas y notas de evaluación.
 
 | Sección | Descripción |
 | :--- | :--- |
-| [MonoSuite](01-MonoSuite/README.es.md) | Juegos y eReader. |
-| [CrossPoint](02-CrossPoint/README.es.md) | eReader. |
-| [MonoMesh](firmware/monomesh/README.es.md) | Cliente Meshtastic independiente. |
+| [MonoSuite](MonoSuite/README.es.md) | Juegos y eReader. |
+| [CrossPoint](CrossPoint/README.es.md) | eReader. |
+| [MonoMesh](MonoMesh/README.es.md) | Cliente Meshtastic independiente. |
 
 ---
 
